@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NORTH LANE | Simple Style, Every Day</title>
+    <!-- Google Fonts: Prompt & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#home" class="brand">
+                <img src="images/logo.png" alt="NORTH LANE Logo" class="brand-logo">
+                <div class="brand-text">
+                    <span class="brand-name">NORTH LANE</span>
+                    <span class="brand-tagline">SIMPLE STYLE, EVERY DAY</span>
+                </div>
+            </a>
+
+            <!-- Navigation Menu -->
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">
+                            <img src="images/icon-home.png" alt="" class="nav-icon">
+                            <span>หน้าแรก</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#features" class="nav-link">
+                            <img src="images/icon-features.png" alt="" class="nav-icon">
+                            <span>จุดเด่น</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#products" class="nav-link">
+                            <img src="images/icon-products.png" alt="" class="nav-icon">
+                            <span>สินค้า</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#promotion" class="nav-link">
+                            <img src="images/icon-promotion.png" alt="" class="nav-icon">
+                            <span>โปรโมชั่น</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#footer" class="nav-link">
+                            <img src="images/icon-contact.png" alt="" class="nav-icon">
+                            <span>ติดต่อเรา</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions (Cart & Mobile Hamburger) -->
+            <div class="header-actions">
+                <button class="cart-btn" id="open-cart-btn" aria-label="เปิดตะกร้าสินค้า">
+                    <img src="images/icon-products.png" alt="ตะกร้าสินค้า" class="cart-icon">
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                <button class="menu-toggle" id="menu-toggle" aria-label="เปิดเมนู">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ================= HERO SECTION ================= -->
+        <section class="hero" id="home">
+            <div class="hero-banner-wrapper">
+                <img src="images/banner.jpg" alt="NORTH LANE Simple Style, Every Day" class="hero-banner-img">
+            </div>
+            <div class="container hero-content-wrapper">
+                <div class="hero-card">
+                    <span class="hero-badge">NEW COLLECTION</span>
+                    <h1 class="hero-title">Simple Style, Every Day</h1>
+                    <p class="hero-subtitle">“เสื้อผ้าสไตล์เรียบง่าย ที่ตอบโจทย์ทุกวัน”</p>
+                    <p class="hero-desc">
+                        ออกแบบมาเพื่อนักศึกษาและวัยเริ่มทำงาน (18–30 ปี) ที่มองหาความคล่องตัว 
+                        แมตช์ง่ายในทุกวัน ไม่ว่าจะเป็นวันเรียน วันทำงาน หรือวันพักผ่อนสบายๆ
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#products" class="btn btn-primary">เลือกชมสินค้า</a>
+                        <a href="#promotion" class="btn btn-outline">ดูโปรโมชั่นพิเศษ</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= FEATURES SECTION ================= -->
+        <section class="section features" id="features">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">WHY NORTH LANE</span>
+                    <h2 class="section-title">เรียบง่าย แต่ลงตัวในทุกโอกาส</h2>
+                    <p class="section-desc">ทุกรายละเอียดถูกออกแบบให้สวมใส่สบาย และใช้งานได้จริงในชีวิตประจำวัน</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon-box">
+                            <img src="images/icon-features.png" alt="ดีไซน์มินิมอล" class="feature-icon">
+                        </div>
+                        <h3 class="feature-title">ดีไซน์มินิมอล คลาสสิก</h3>
+                        <p class="feature-text">
+                            โทนสีสุภาพ คุมโทนง่าย ตัดเย็บเรียบหรู ไม่ตกเทรนด์ 
+                            หยิบมาใส่เมื่อไหร่ก็ดูดีมีสไตล์
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon-box">
+                            <img src="images/icon-products.png" alt="แมตช์ได้หลายลุค" class="feature-icon">
+                        </div>
+                        <h3 class="feature-title">จับคู่ได้หลายลุค</h3>
+                        <p class="feature-text">
+                            ตัวเดียวเอาอยู่ ทั้งลุคไปเรียนในมหาวิทยาลัย 
+                            ลุคทำงานแบบ Smart Casual หรือวันหยุดพักผ่อน
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon-box">
+                            <img src="images/icon-home.png" alt="ใส่สบายทุกวัน" class="feature-icon">
+                        </div>
+                        <h3 class="feature-title">เนื้อผ้าใส่สบาย ระบายอากาศดี</h3>
+                        <p class="feature-text">
+                            คัดสรรเนื้อผ้าที่นุ่มสบาย เหมาะกับสภาพอากาศเมืองไทย 
+                            คล่องตัวตลอดทั้งวันโดยไม่รู้สึกอึดอัด
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PRODUCTS SECTION ================= -->
+        <section class="section products" id="products">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">ESSENTIAL ITEMS</span>
+                    <h2 class="section-title">สินค้าแนะนำ</h2>
+                    <p class="section-desc">ไอเทมพื้นฐานที่ควรมีติดตู้ เลือกหยิบใส่ได้ทุกวัน</p>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Product 01 -->
+                    <article class="product-card">
+                        <div class="product-img-wrap">
+                            <img src="images/product-01.jpg" alt="Everyday Basic Tee" class="product-img">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-header">
+                                <h3 class="product-name">Everyday Basic Tee</h3>
+                                <span class="product-price">390 บาท</span>
+                            </div>
+                            <p class="product-desc">ดีไซน์เรียบง่าย แมตช์ได้หลายลุค สวมใส่สบายได้ทุกวัน</p>
+                            
+                            <div class="product-options">
+                                <label class="option-label">เลือกไซส์:</label>
+                                <div class="size-selector" data-product="p1">
+                                    <button type="button" class="size-btn" data-size="S">S</button>
+                                    <button type="button" class="size-btn active" data-size="M">M</button>
+                                    <button type="button" class="size-btn" data-size="L">L</button>
+                                    <button type="button" class="size-btn" data-size="XL">XL</button>
+                                </div>
+                            </div>
+
+                            <button type="button" class="btn btn-primary btn-block add-to-cart-btn" 
+                                data-id="p1" 
+                                data-name="Everyday Basic Tee" 
+                                data-price="390" 
+                                data-img="images/product-01.jpg">
+                                เพิ่มลงตะกร้า • 390 บาท
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Product 02 -->
+                    <article class="product-card">
+                        <div class="product-img-wrap">
+                            <img src="images/product-02.jpg" alt="Relax Fit Shirt" class="product-img">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-header">
+                                <h3 class="product-name">Relax Fit Shirt</h3>
+                                <span class="product-price">450 บาท</span>
+                            </div>
+                            <p class="product-desc">เหมาะกับหลายโอกาส ใส่สบายทุกวัน ทรงสวยสุภาพ</p>
+                            
+                            <div class="product-options">
+                                <label class="option-label">เลือกไซส์:</label>
+                                <div class="size-selector" data-product="p2">
+                                    <button type="button" class="size-btn" data-size="S">S</button>
+                                    <button type="button" class="size-btn active" data-size="M">M</button>
+                                    <button type="button" class="size-btn" data-size="L">L</button>
+                                    <button type="button" class="size-btn" data-size="XL">XL</button>
+                                </div>
+                            </div>
+
+                            <button type="button" class="btn btn-primary btn-block add-to-cart-btn" 
+                                data-id="p2" 
+                                data-name="Relax Fit Shirt" 
+                                data-price="450" 
+                                data-img="images/product-02.jpg">
+                                เพิ่มลงตะกร้า • 450 บาท
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PROMOTION SECTION ================= -->
+        <section class="section promotion" id="promotion">
+            <div class="container">
+                <div class="promo-box">
+                    <div class="promo-image-col">
+                        <img src="images/promotion.png" alt="โปรโมชั่น NORTH LANE ซื้อครบ 2 ชิ้น ลด 10%" class="promo-img">
+                    </div>
+                    <div class="promo-content-col">
+                        <div class="promo-badge">
+                            <img src="images/icon-promotion.png" alt="" class="promo-badge-icon">
+                            <span>SPECIAL OFFER</span>
+                        </div>
+                        <h2 class="promo-title">เพียงซื้อสินค้าครบ 2 ชิ้น<br>รับส่วนลดทันที 10%</h2>
+                        <p class="promo-desc">
+                            จับคู่ไอเทมโปรดของคุณ ไม่ว่าจะเป็น <strong>Everyday Basic Tee</strong> หรือ <strong>Relax Fit Shirt</strong> 
+                            คละแบบ คละไซส์ได้ ระบบจะคำนวณส่วนลด 10% ให้คุณอัตโนมัติในตะกร้าสินค้า
+                        </p>
+                        <div class="promo-highlight">
+                            <span>โค้ดส่วนลด: <strong>NORTH10</strong> (คำนวณอัตโนมัติเมื่อครบ 2 ชิ้น)</span>
+                        </div>
+                        <div class="promo-actions">
+                            <button type="button" class="btn btn-light" id="copy-promo-btn">คัดลอกโค้ดส่วนลด</button>
+                            <a href="#products" class="btn btn-outline-light">ช้อปเลย</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo-group">
+                        <img src="images/logo.png" alt="NORTH LANE Logo" class="footer-logo">
+                        <div>
+                            <h3 class="footer-brand-name">NORTH LANE</h3>
+                            <p class="footer-tagline">Simple Style, Every Day</p>
+                        </div>
+                    </div>
+                    <p class="footer-about">
+                        เสื้อผ้าแฟชั่นลำลองสไตล์มินิมอล สำหรับนักศึกษาและวัยเริ่มทำงาน 
+                        เรียบง่าย จับคู่ได้ทุกวัน
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h4 class="footer-heading">เมนูลัด</h4>
+                    <ul>
+                        <li><a href="#home">หน้าแรก</a></li>
+                        <li><a href="#features">จุดเด่นของเรา</a></li>
+                        <li><a href="#products">สินค้าทั้งหมด</a></li>
+                        <li><a href="#promotion">โปรโมชั่นพิเศษ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4 class="footer-heading">
+                        <img src="images/icon-contact.png" alt="" class="footer-contact-icon">
+                        ติดต่อสอบถาม / สั่งซื้อ
+                    </h4>
+                    <ul class="contact-list">
+                        <li>เวลาทำการ: ทุกวัน 09:00 – 21:00 น.</li>
+                        <li>Line Official: @northlane.th</li>
+                        <li>Instagram: @northlane.official</li>
+                        <li>Email: hello@northlane-style.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 NORTH LANE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= CART DRAWER (MODAL) ================= -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
+        <div class="cart-drawer-header">
+            <h3>ตะกร้าสินค้าของคุณ</h3>
+            <button type="button" class="close-cart-btn" id="close-cart-btn" aria-label="ปิดตะกร้า">&times;</button>
+        </div>
+
+        <div class="cart-promo-notice" id="cart-promo-notice">
+            ซื้อเพิ่มอีก 2 ชิ้น เพื่อรับส่วนลดทันที 10%!
+        </div>
+
+        <div class="cart-items" id="cart-items">
+            <!-- รายการสินค้าจะถูกสร้างด้วย JavaScript -->
+        </div>
+
+        <div class="cart-drawer-footer">
+            <div class="summary-row">
+                <span>ยอดรวมสินค้า</span>
+                <span id="cart-subtotal">0 บาท</span>
+            </div>
+            <div class="summary-row discount-row" id="discount-row" style="display: none;">
+                <span>ส่วนลด 10% (ซื้อครบ 2 ชิ้น)</span>
+                <span id="cart-discount">-0 บาท</span>
+            </div>
+            <div class="summary-row total-row">
+                <span>ยอดสุทธิ</span>
+                <span id="cart-total">0 บาท</span>
+            </div>
+            <button type="button" class="btn btn-primary btn-block" id="checkout-btn">ดำเนินการสั่งซื้อ</button>
+        </div>
+    </aside>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
